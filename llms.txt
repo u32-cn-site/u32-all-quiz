@@ -4,7 +4,7 @@
 
 ## 链接
 
-- 在线站点：https://u32-cn-site.github.io/u32-all-quiz/
+- 在线站点：https://u32-all-quiz.u32.cn/
 - 题集格式与使用说明：见仓库 README.md
 
 ## AI 使用指引
