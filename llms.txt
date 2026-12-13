@@ -1,0 +1,15 @@
+# 全能测验 AllQuiz
+
+一个纯前端测验单页应用：导入 JSON 题集后按顺序出题，支持单选、多选、填空；单选题可用 `speak` 字段由浏览器朗读英文句子（只朗读、不显示）。
+
+## 链接
+
+- 在线站点：https://u32-cn-site.github.io/u32-all-quiz/
+- 题集格式与使用说明：见仓库 README.md
+
+## AI 使用指引
+
+1. 直接访问站点，粘贴题集 JSON 或选择 `.json` 文件，点「开始练习」。
+2. 题集结构：`{ title, description?, shuffle?, questions: [...] }`。
+3. 题目字段：`type`（single / multiple / fill）、`content`（显示的题干，字符串或 `{type:'html',innerHTML}`）、`speak?`（可选朗读纯文本，仅单选使用）、`options`（选择题必填）、`answer`（单选为索引、多选为索引数组、填空为可接受字符串数组）。
+4. 本站不需要登录，题集只在浏览器内存中，不持久化。
